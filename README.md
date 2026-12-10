@@ -11,6 +11,8 @@ Make sure to get the rest of the data from Dropbox: https://www.dropbox.com/scl/
 # The Missing Link in Synthetic Voices: Exploring the Vocal Features Behind Cyberattack Deception
 With recent improvements in AI, we confront the increasing use of deepfake voices in cyberattacks - but how much do we really know about them? With limited existing literature in the field, this paper aims to inspire a line of new research into how synthetic voices deceive victims in social engineering attacks. We launch this field with the creation of a synthetic speech tool configured for user-specified adjustment of various vocal characteristics, meant for use in investigating the properties of manipulative speech patterns. In creating this tool, we conducted a literature review and scoping review to establish the needs of this area and collect existing knowledge on how voices can be used to persuade and deceive. Subsequent ideas for research using this tool are discussed, plotting the future directions of this new field. By cultivating an understanding of synthetic cyberattack-intended speech, we aim to devise better and more knowledgeable preventative measures.
 
+**Read the full paper in _dissertation.pdf_**
+
 -------
 
 ### SETUP INSTRUCTIONS
